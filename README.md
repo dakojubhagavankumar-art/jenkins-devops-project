@@ -10,7 +10,7 @@ This project contains a simple Flask web application and a Jenkins pipeline. Jen
 
 ## Technologies Used
 
-- **Python** — application language
+- **Python** — application language 1
 - **Flask** — lightweight web framework .1
 - **Pytest** — automated testing
 - **Jenkins** — CI pipeline automation
